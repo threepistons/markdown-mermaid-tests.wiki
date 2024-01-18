@@ -1,6 +1,7 @@
 ```mermaid
 ---
 title: Puppet control repo Git flow
+---
 %%{init: { 'gitGraph': {'mainBranchName': 'master'}} }%%
 gitGraph
     commit
